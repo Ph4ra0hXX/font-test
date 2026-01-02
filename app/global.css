@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Great Vibes";
+  src: url("/Great_Vibes/GreatVibes.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+body {
+  font-family: "Great Vibes";
+}
