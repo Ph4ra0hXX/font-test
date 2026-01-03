@@ -1,4 +1,3 @@
-
 <template>
   <div class="menu-container">
     <h1>Monte seu Burguer</h1>
@@ -27,10 +26,13 @@
     </form>
     <div class="resumo">
       <h2>Seu Burguer:</h2>
-      <p><strong>Pão:</strong> {{ burguer.pao || 'Nenhum selecionado' }}</p>
-      <p><strong>Carne:</strong> {{ burguer.carne || 'Nenhum selecionado' }}</p>
-      <p><strong>Adicionais:</strong> 
-        <span v-if="burguer.adicionais.length">{{ burguer.adicionais.join(', ') }}</span>
+      <p><strong>Pão:</strong> {{ burguer.pao || "Nenhum selecionado" }}</p>
+      <p><strong>Carne:</strong> {{ burguer.carne || "Nenhum selecionado" }}</p>
+      <p>
+        <strong>Adicionais:</strong>
+        <span v-if="burguer.adicionais.length">{{
+          burguer.adicionais.join(", ")
+        }}</span>
         <span v-else>Nenhum selecionado</span>
       </p>
     </div>
@@ -38,7 +40,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { ref } from "vue";
 import "./global.css";
 
 const paes = ["Brioche", "Australiano", "Integral"];
@@ -46,9 +48,9 @@ const carnes = ["Bovina", "Frango", "Vegetariana"];
 const adicionais = ["Queijo", "Bacon", "Alface", "Tomate", "Cebola", "Picles"];
 
 const burguer = ref({
-  pao: '',
-  carne: '',
-  adicionais: []
+  pao: "",
+  carne: "",
+  adicionais: [],
 });
 </script>
 
@@ -59,7 +61,7 @@ const burguer = ref({
   padding: 2rem;
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 .section {
   margin-bottom: 1.5rem;
